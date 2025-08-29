@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Al's Plumbing LLC - Professional plumbing services in Dalton, WI. 29 years of experience, 24/7 emergency service. Licensed plumber serving Wisconsin.">
+    <meta name="keywords" content="plumbing, Dalton WI, emergency plumber, bathroom renovation, licensed plumber, Wisconsin">
+    <title>Al's Plumbing LLC - Professional Plumbing Services in Dalton, WI</title>
+    <style>
+        /* CSS Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            font-size: 100%;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+            min-height: 100vh;
+        }
+
+        /* Skip to main content for screen readers */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 6px;
+            background: #0066cc;
+            color: white;
+            padding: 8px;
+            text-decoration: none;
+            border-radius: 4px;
+            z-index: 1000;
+        }
+
+        .skip-link:focus {
+            top: 6px;
+        }
+
+        /* Focus styles for accessibility */
+        *:focus {
+            outline: 3px solid #0066cc;
+            outline-offset: 2px;
+        }
+
+        button:focus,
+        a:focus {
+            outline: 3px solid #0066cc;
+            outline-offset: 2px;
+        }
+
+        /* Container and Layout */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        .section-padding {
+            padding: 4rem 0;
+        }
+
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            text-align: right;
+        }
+
+        .phone-number {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #ffd700;
+        }
+
+        .emergency-text {
+            font-size: 0.9rem;
+            color: #e6f3ff;
+        }
+
+        /* Navigation */
+        nav {
+            background: rgba(255,255,255,0.1);
+            margin-top: 1rem;
+        }
+
+        .nav-list {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0;
+        }
+
+        .nav-item {
+            flex: 1;
+            min-width: 120px;
+        }
+
+        .nav-link {
+            display: block;
+            padding: 1rem;
+            color: white;
+            text-decoration: none;
+            text-align: center;
+            transition: background-color 0.3s ease;
+            border: none;
+            background: transparent;
+        }
+
+        .nav-link:hover,
+        .nav-link:focus {
+            background: rgba(255,255,255,0.2);
+            outline: 2px solid #ffd700;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(30, 60, 114, 0.8), rgba(42, 82, 152, 0.8)),
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23f0f8ff" width="1200" height="600"/><g fill="%234a90e2" opacity="0.1"><circle cx="200" cy="150" r="80"/><circle cx="800" cy="200" r="60"/><circle cx="1000" cy="400" r="100"/><rect x="300" y="350" width="150" height="100" rx="10"/></g></svg>');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 6rem 0;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: bold;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero-content p {
+            font-size: clamp(1.1rem, 2vw, 1.5rem);
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1rem;
+        }
+
+        .btn-primary {
+            background: #ffd700;
+            color: #1e3c72;
+        }
+
+        .btn-primary:hover,
+        .btn-primary:focus {
+            background: #ffed4e;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255, 215, 0, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover,
+        .btn-secondary:focus {
+            background: white;
+            color: #1e3c72;
+        }
+
+        /* Services Section */
+        .services {
+            background: white;
+        }
+
+        .services h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #1e3c72;
+            margin-bottom: 3rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #e9ecef;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .service-icon {
+            width: 60px;
+            height: 60px;
+            background: #1e3c72;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            color: #1e3c72;
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* About Section */
+        .about {
+            background: linear-gradient(45deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            font-size: 2.5rem;
+            color: #1e3c72;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text p {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 1.5rem;
+            line-height: 1.7;
+        }
+
+        .stats-list {
+            list-style: none;
+            margin-top: 2rem;
+        }
+
+        .stats-list li {
+            padding: 0.5rem 0;
+            font-size: 1.1rem;
+            color: #333;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .stats-list li:last-child {
+            border-bottom: none;
+        }
+
+        .about-image {
+            background: #1e3c72;
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+            color: white;
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* Reviews Section */
+        .reviews {
+            background: white;
+        }
+
+        .reviews h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #1e3c72;
+            margin-bottom: 3rem;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .review-card {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-left: 4px solid #ffd700;
+        }
+
+        .review-text {
+            font-style: italic;
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .review-author {
+            font-weight: bold;
+            color: #1e3c72;
+        }
+
+        .stars {
+            color: #ffd700;
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .contact-info h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: #ffd700;
+        }
+
+        .contact-details {
+            list-style: none;
+        }
+
+        .contact-details li {
+            padding: 1rem 0;
+            font-size: 1.2rem;
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .contact-details li:last-child {
+            border-bottom: none;
+        }
+
+        .contact-form h3 {
+            font-size: 1.8rem;
+            margin-bottom: 2rem;
+            color: #ffd700;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+            color: white;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 1rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            background: rgba(255,255,255,0.9);
+            color: #333;
+        }
+
+        .form-control:focus {
+            background: white;
+            outline: 3px solid #ffd700;
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            color: #ffd700;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .footer-section p,
+        .footer-section li {
+            color: #ccc;
+            line-height: 1.6;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            padding: 0.3rem 0;
+        }
+
+        .copyright {
+            border-top: 1px solid #444;
+            padding-top: 2rem;
+            color: #999;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .contact-info {
+                text-align: center;
+            }
+
+            .nav-list {
+                flex-direction: column;
+            }
+
+            .nav-item {
+                min-width: auto;
+            }
+
+            .about-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+
+        /* High contrast mode support */
+        @media (prefers-contrast: high) {
+            body {
+                background: white;
+                color: black;
+            }
+            
+            .hero {
+                background: black;
+                color: white;
+            }
+        }
+
+        /* Reduced motion support */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+            
+            html {
+                scroll-behavior: auto;
+            }
+        }
+
+        /* Print styles */
+        @media print {
+            header,
+            footer,
+            nav,
+            .cta-buttons {
+                display: none;
+            }
+            
+            body {
+                color: black;
+                background: white;
+            }
+            
+            .section-padding {
+                padding: 1rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Skip to main content link for screen readers -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo" aria-label="Al's Plumbing LLC Home">Al's Plumbing LLC</a>
+                <div class="contact-info">
+                    <div class="phone-number">
+                        <a href="tel:+19203949903" style="color: inherit; text-decoration: none;" aria-label="Call Al's Plumbing at 920-394-9903">(920) 394-9903</a>
+                    </div>
+                    <div class="emergency-text">24/7 Emergency Service Available</div>
+                </div>
+            </div>
+            <nav role="navigation" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#services" class="nav-link">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#reviews" class="nav-link">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 id="hero-heading">Professional Plumbing Services in Dalton, Wisconsin</h1>
+                    <p>Trusted by the community for 29 years. Licensed, experienced, and ready to help with all your plumbing needs.</p>
+                    <div class="cta-buttons">
+                        <a href="tel:+19203949903" class="btn btn-primary" aria-label="Call now for emergency plumbing service">Call Now - Emergency Service</a>
+                        <a href="#contact" class="btn btn-secondary">Get Free Estimate</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section-padding" aria-labelledby="services-heading">
+            <div class="container">
+                <h2 id="services-heading">Our Plumbing Services</h2>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="30" height="30" viewBox="0 0 24 24" fill="white">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.94-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+                            </svg>
+                        </div>
+                        <h3>Emergency Plumbing</h3>
+                        <p>24/7 emergency service for urgent plumbing issues. Burst pipes, severe leaks, and other plumbing emergencies require immediate attention.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="30" height="30" viewBox="0 0 24 24" fill="white">
+                                <path d="M9,2V8H11V11H5C3.89,11 3,11.89 3,13V16H5V20H7V16H9V20H11V16H13V20H15V16H17V20H19V16H21V13C21,11.89 20.11,11 19,11H13V8H15V2H9M11,4H13V6H11V4Z"/>
+                            </svg>
+                        </div>
+                        <h3>Bathroom Renovation</h3>
+                        <p>Complete bathroom remodeling services including fixture installation, plumbing updates, and custom solutions for your home.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="30" height="30" viewBox="0 0 24 24" fill="white">
+                                <path d="M5,7V13H11V7H5M5,5H11A2,2 0 0,1 13,7V13A2,2 0 0,1 11,15H5A2,2 0 0,1 3,13V7A2,2 0 0,1 5,5M17,4H19V16H17V4M17,17H19V20H17V17Z"/>
+                            </svg>
+                        </div>
+                        <h3>Drain Cleaning</h3>
+                        <p>Professional drain cleaning services to clear clogs and maintain your plumbing system's efficiency and longevity.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="30" height="30" viewBox="0 0 24 24" fill="white">
+                                <path d="M12,3L2,12H5V20H19V12H22L12,3M12,8.75A2.25,2.25 0 0,1 14.25,11A2.25,2.25 0 0,1 12,13.25A2.25,2.25 0 0,1 9.75,11A2.25,2.25 0 0,1 12,8.75M12,15C13.79,15 16,16.42 16,18V19H8V18C8,16.42 10.21,15 12,15Z"/>
+                            </svg>
+                        </div>
+                        <h3>Residential Plumbing</h3>
+                        <p>Complete residential plumbing services including installation, repair, and maintenance for homes throughout Wisconsin.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="30" height="30" viewBox="0 0 24 24" fill="white">
+                                <path d="M19,7V4H5V7H19M21,2A2,2 0 0,1 23,4V16A2,2 0 0,1 21,18H17V20A1,1 0 0,1 16,21H8A1,1 0 0,1 7,20V18H3A2,2 0 0,1 1,16V4A2,2 0 0,1 3,2H21M9,18V19H15V18H9Z"/>
+                            </svg>
+                        </div>
+                        <h3>Fixture Installation</h3>
+                        <p>Professional installation of faucets, toilets, water heaters, and other plumbing fixtures with warranty on our work.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="30" height="30" viewBox="0 0 24 24" fill="white">
+                                <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M11,16.5L18,9.5L16.59,8.09L11,13.67L7.91,10.59L6.5,12L11,16.5Z"/>
+                            </svg>
+                        </div>
+                        <h3>Pipe Repair & Replacement</h3>
+                        <p>Expert pipe repair and replacement services using quality materials and modern techniques for long-lasting results.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-padding" aria-labelledby="about-heading">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2 id="about-heading">About Al's Plumbing LLC</h2>
+                        <p>With 29 years of dedicated service to the Dalton, Wisconsin community, Al's Plumbing LLC has built a reputation for quality workmanship and reliable service. We are a fully licensed and insured plumbing company committed to providing exceptional service to our customers.</p>
+                        <p>Our expertise spans residential and commercial plumbing, from simple repairs to complex bathroom renovations. We take pride in our prompt response times, fair pricing, and commitment to customer satisfaction.</p>
+                        <ul class="stats-list">
+                            <li><strong>29 Years</strong> of professional experience</li>
+                            <li><strong>Licensed</strong> contractor (#982229, #1107892)</li>
+                            <li><strong>24/7</strong> emergency service available</li>
+                            <li><strong>Fully Insured</strong> for your protection</li>
+                            <li><strong>Local</strong> Dalton, Wisconsin business</li>
+                        </ul>
+                    </div>
+                    <div class="about-image">
+                        <h3>Why Choose Al's Plumbing?</h3>
+                        <p style="margin: 1rem 0;">Professional, reliable, and experienced plumber serving Wisconsin with integrity and skill.</p>
+                        <ul style="list-style: none; text-align: left; margin-top: 2rem;">
+                            <li style="padding: 0.5rem 0;">✓ Licensed & Insured Professional</li>
+                            <li style="padding: 0.5rem 0;">✓ 29 Years Local Experience</li>
+                            <li style="padding: 0.5rem 0;">✓ 24/7 Emergency Response</li>
+                            <li style="padding: 0.5rem 0;">✓ Fair & Transparent Pricing</li>
+                            <li style="padding: 0.5rem 0;">✓ Quality Workmanship Guarantee</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section id="reviews" class="reviews section-padding" aria-labelledby="reviews-heading">
+            <div class="container">
+                <h2 id="reviews-heading">What Our Customers Say</h2>
+                <div class="reviews-grid">
+                    <article class="review-card">
+                        <div class="stars" aria-label="5 star rating">★★★★★</div>
+                        <p class="review-text">"Al was a great help, and answered all my questions! Professional service from start to finish."</p>
+                        <div class="review-author">- Satisfied Customer</div>
+                    </article>
+                    
+                    <article class="review-card">
+                        <div class="stars" aria-label="5 star rating">★★★★★</div>
+                        <p class="review-text">"He rocks!!! Easy to talk to and gets it done!!! Would definitely recommend Al's Plumbing to anyone needing quality work."</p>
+                        <div class="review-author">- Happy Homeowner</div>
+                    </article>
+                    
+                    <article class="review-card">
+                        <div class="stars" aria-label="5 star rating">★★★★★</div>
+                        <p class="review-text">"Quality plumbing services that won't break the bank. Al's commitment to customer satisfaction shows in every job."</p>
+                        <div class="review-author">- Local Resident</div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding" aria-labelledby="contact-heading">
+            <div class="container">
+                <div class="contact-content">
+                    <div class="contact-info">
